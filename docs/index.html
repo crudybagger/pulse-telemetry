@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse · Industrial telemetry</title>
+<link rel="stylesheet" href="style.css">
+<style>body{--bg:#f6f5ef;--card:white;--line:#deded8;--ink:#172e32;--dim:#506165;--accent:#006960}code{overflow-wrap:anywhere}input{width:100%;accent-color:var(--accent)}</style>
+<header><strong><span>∿</span> Pulse</strong><nav><a href="https://github.com/crudybagger/pulse-telemetry#quick-start">Setup</a><a href="https://github.com/crudybagger/pulse-telemetry">GitHub ↗</a></nav></header>
+<main><small>Python / SQLite / Event time</small>
+<h1>What happens when sensors send data twice?</h1>
+<p>Eight simulated machines sent 51,613 readings, including retries. Pulse counted each ID once and kept late readings out of minute averages. Explore the recorded windows and compare both runs.</p>
+<section><div class="row"><select id="machine" aria-label="Machine"></select><small>Temperature spikes per minute</small></div>
+<div id="stats"></div>
+<svg viewBox="0 0 840 180" preserveAspectRatio="none" role="img" aria-label="Number of readings above 80 degrees Celsius per minute"></svg>
+<input type="range" id="minute" aria-label="Minute" min="0" value="0">
+<p id="detail" aria-live="polite"></p></section>
+<section><div class="row"><small>Replay check · All machines</small><button class="primary" id="compare" aria-expanded="false">Compare runs</button></div><p id="result" aria-live="polite"></p></section></main>
+<footer>Seed 7 · Synthetic readings<a download href="snapshot.json">Download snapshot ↓</a></footer>
+<script src="app.js"></script></html>

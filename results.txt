@@ -1,0 +1,9 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.14 3.53.1
+first deliveries=51613 seconds=4.5559 rate=11329/s
+unique=50000 late=942 kept=49058 windows=840 spikes=502 digest=f14d1f780a4fb6aea7c0f4d6dd96cbd1444fb37c3f69b1e5d8551a9a7e139416
+replay deliveries=51613 seconds=0.6347 rate=81320/s
+unique=50000 late=942 kept=49058 windows=840 spikes=502 digest=f14d1f780a4fb6aea7c0f4d6dd96cbd1444fb37c3f69b1e5d8551a9a7e139416
+Most spikes (machine, minute start, mean C, spike count)
+(0, 0, 65.09, 1)
+(0, 60, 64.66, 1)
+(0, 180, 65.45, 1)
